@@ -1,6 +1,6 @@
-#### Install
+## Install
 
-Run the following command in a _**Command Prompt**_. This does _**NOT**_ require the user to be an Administrator.
+Run the following command in a _**Command Prompt**_. This does _**NOT**_ require the user to be an `Administrator`.
 
 ```Batchfile
 @powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString('https://raw.githubusercontent.com/paulbouwer/svm/master/install/installer.ps1'))" && SET PATH=%HOME%\.svm\bin\;%HOME%\.svm\shims\;%PATH%
@@ -16,7 +16,7 @@ Type the following in the _**Command Prompt**_ to get started:
 svm help
 ```
 
-#### Previous Versions
+## Previous Versions
 
 Currently, svm does not support in-place upgrades. You will have to delete the previous version at `%HOME%\.svm` before running the installer again.
 
