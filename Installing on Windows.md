@@ -10,8 +10,6 @@ This will download the _**PowerShell**_ based installer, execute the installer u
 
 svm will be installed to `%HOME%\.svm`. Example: `C:\Users\Paul\.svm`
 
-#### Using
-
 Type the following in the _**Command Prompt**_ to get started:
 
 ```Batchfile
