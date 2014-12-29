@@ -17,3 +17,11 @@
  - [Use](Using scriptcs versions)
  - [List](Listing scriptcs versions)
  - [Remove](Removing scriptcs versions)
+
+***
+
+- How it works
+
+***
+
+- Community
