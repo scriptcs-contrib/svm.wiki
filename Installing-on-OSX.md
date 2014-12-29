@@ -1,6 +1,6 @@
 ## Prerequisites
 
-Mono for Mac OS X is available as a Mac Package (.pkg). Download and install the latest version from:
+Mono is required. Download and install the latest version as an OSX Package (.pkg) from:
 
 ```
 http://www.mono-project.com/download/#download-mac
