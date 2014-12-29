@@ -1,0 +1,14 @@
+![svm](https://raw.githubusercontent.com/paulbouwer/scriptcs-svm/master/assets/logo.png)
+
+scriptcs version manager
+
+svm is a cross platform version manager for [scriptcs](http://scriptcs.net/ "scriptcs makes it easy to write and execute C# with a simple text editor.") available on Windows, Mac OS X and Linux. This work and implementation was inspired by [rbenv](https://github.com/sstephenson/rbenv), [rvm](https://github.com/wayneeseguin/rvm), [kvm](https://github.com/aspnet/KRuntime/tree/dev/setup) and [nvm](https://github.com/creationix/nvm).
+
+**Install scriptcs version**
+```
+> svm install 0.12.0
+```
+**Use scriptcs version**
+```
+> svm use 0.12.0
+```
