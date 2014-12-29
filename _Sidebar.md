@@ -6,5 +6,5 @@
 
 - Installing
  - [Windows](Installing on Windows)
- - [[OSX]]
- - [[Linux]]
+ - [OSX](Installing on OSX)
+ - [Linux](Installing on Linux)
