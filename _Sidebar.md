@@ -13,7 +13,7 @@
 ***
 
 - [[scriptcs versions]]
- - [installing](Installing scriptcs versions)
- - [using](Using scriptcs versions)
- - [listing](Listing scriptcs versions)
- - [removing](Removing scriptcs versions)
+ - [Install](Installing scriptcs versions)
+ - [Use](Using scriptcs versions)
+ - [List](Listing scriptcs versions)
+ - [Remove](Removing scriptcs versions)
