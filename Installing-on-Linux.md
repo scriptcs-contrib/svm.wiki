@@ -14,7 +14,7 @@ make
 sudo make install
 ```
 
-The following packages are required: `unzip`, `curl`. Install them as follows:
+The following packages are required: `unzip`, `curl`. Install them on Ubuntu 14.04 as follows:
 
 ```Shell
 sudo apt-get -y install unzip curl
