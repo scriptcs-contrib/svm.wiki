@@ -8,6 +8,7 @@
 - [Windows](Installing svm on Windows)
 - [OSX](Installing svm on OSX)
 - [Linux](Installing svm on Linux)
+
 [[Updating svm]]
 
 ***
