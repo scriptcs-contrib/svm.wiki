@@ -62,7 +62,7 @@ The following command will install a scriptcs version from path `<path>` as vers
 
 **Example**
 
-This example installs a soft-linked version `devbuild-0.13.0` from the local folder `C:\scriptcs\artifacts\Release\bin`. The `JUNCTION` (softlink) is visible via the `DIR` command.
+This example installs a soft-linked version `devbuild-0.13.0` from the local folder `C:\scriptcs\artifacts\Release\bin`. The `JUNCTION` (softlink) is visible via the `dir` command.
 
 ```Shell
  > svm install devbuild-0.13.0 -f 'C:\scriptcs\artifacts\Release\bin'
@@ -86,7 +86,7 @@ This example installs a soft-linked version `devbuild-0.13.0` from the local fol
 
 **Example**
 
-This example installs a snapshot version of the `devbuild-0.13.0` from the local folder `C:\scriptcs\artifacts\Release\bin`. There is no `JUNCTION` (softlink) visible via the `DIR` command. 
+This example installs a snapshot version of the `devbuild-0.13.0` from the local folder `C:\scriptcs\artifacts\Release\bin`. There is no `JUNCTION` (softlink) visible via the `dir` command. 
 ```Shell
  > svm install devbuild-0.13.0 -from 'C:\scriptcs\artifacts\Release\bin' -snapshot
 
@@ -98,7 +98,6 @@ This example installs a snapshot version of the `devbuild-0.13.0` from the local
  Consider using svm use <version> to set it as the active scriptcs version.
 
  > dir %HOME%\.svm\versions
- 
  Directory of C:\Users\Paul\.svm\versions
 
  29/12/2014  08:57 PM    <DIR>          .
@@ -110,6 +109,15 @@ This example installs a snapshot version of the `devbuild-0.13.0` from the local
 
 **Example**
 
+The following example installs the `0.12.0-nightly-141224` version from the nightly NuGet package downloaded from the scriptcs nightly repository on MyGet.
+
 ```Shell
- > svm install 0.11.0 -from 'C:\Downloads\ScriptCs.0.10.1.nupkg'
+ > svm install 0.12.0-nightly-141224 -from 'C:\Downloads\scriptcs.0.12.0-nightly-141224.nupkg'
+
+ scriptcs version manager - 0.3.3
+
+ Obtaining version '0.12.0-nightly-141224' from 'C:\Downloads\scriptcs.0.12.0-nightly-141224.nupkg'.
+ Installing version '0.12.0-nightly-141224'.
+ Version '0.12.0-nightly-141224' is now available.
+ Consider using svm use <version> to set it as the active scriptcs version.
 ```
