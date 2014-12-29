@@ -1,15 +1,25 @@
-### Install ###
+#### Install
 
-The easiest way to obtain `svm` is to run the following command in a command prompt. This can be run as a non-Administrator user.
+Run the following command in a _**Command Prompt**_. This does _**NOT**_ require the user to be an Administrator.
 
 ```Batchfile
 @powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString('https://raw.githubusercontent.com/paulbouwer/svm/master/install/installer.ps1'))" && SET PATH=%HOME%\.svm\bin\;%HOME%\.svm\shims\;%PATH%
 ```
 
-### Start using ###
+This will download the _**PowerShell**_ based installer, execute the installer using _**PowerShell**_ and set the _**PATH**_ correctly in the _**Command Prompt**_ to allow you to start using svm right away.
 
-Type the following in the command prompt to get started:
+svm will be installed to `%HOME%\.svm`. Example: `C:\Users\Paul\.svm`
+
+#### Using
+
+Type the following in the _**Command Prompt**_ to get started:
 
 ```Batchfile
 svm help
 ```
+
+#### Previous Versions
+
+Currently, svm does not support in-place upgrades. You will have to delete the previous version at `%HOME%\.svm` before running the installer again.
+
+In-place upgrades are on the roadmap.
