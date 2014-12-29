@@ -54,18 +54,62 @@ The versions available are from the hard-coded list in svm that only contains th
 
 ## Install version from path
 
+The following command will install a scriptcs version from path `<path>` as version `<version>`. The path may be a local folder or a local NuGet package. If the path is a local folder, then a soft link to the local folder is created. Use the `-snapshot` option to create a snapshot of the local folder instead of a soft link.
+
 ```Shell
   svm install <version> <-f|-from> <path> [-s|-snapshot]
 ```
 
-** Example ** 
+**Example**
 
+This example installs a soft-linked version `devbuild-0.13.0` from the local folder `C:\scriptcs\artifacts\Release\bin`. The `JUNCTION` (softlink) is visible via the `DIR` command.
+
+```Shell
+ > svm install devbuild-0.13.0 -f 'C:\scriptcs\artifacts\Release\bin'
+
+ scriptcs version manager - 0.3.3
+
+ Obtaining version 'devbuild-0.13.0' from 'C:\scriptcs\artifacts\Release\bin'.
+ Installing version 'devbuild-0.13.0'.
+ Version 'devbuild-0.13.0' is now available.
+ Consider using svm use <version> to set it as the active scriptcs version.
+
+ > dir %HOME%\.svm\versions
+ Directory of C:\Users\Paul\.svm\versions
+
+ 29/12/2014  08:46 PM    <DIR>          .
+ 29/12/2014  08:46 PM    <DIR>          ..
+ 13/12/2014  08:32 AM    <DIR>          0.11.0
+ 29/12/2014  08:24 PM    <DIR>          0.12.0
+ 29/12/2014  08:46 PM    <JUNCTION>     devbuild-0.13.0 [C:\scriptcs\artifacts\Release\bin]
 ```
-  Install scriptcs version from path <path> as version <version>. Path may be a local folder or a local NuGet 
-  package. If Path is a local folder, then a soft link to the local folder is created. Use the -snapshot option
-  to create a snapshot of the local folder instead of a soft link. 
-  examples:
-  > svm install mybuild-0.11.0 -f 'C:\scriptcs\artifacts\Release\bin'
-  > svm install mybuild-0.11.0 -from '/tmp/scriptcs/artifacts/Release/bin' -snapshot
-  > svm install 0.11.0 -from 'C:\Downloads\ScriptCs.0.10.1.nupkg'
+
+**Example**
+
+This example installs a snapshot version of the `devbuild-0.13.0` from the local folder `C:\scriptcs\artifacts\Release\bin`. There is no `JUNCTION` (softlink) visible via the `DIR` command. 
+```Shell
+ > svm install devbuild-0.13.0 -from 'C:\scriptcs\artifacts\Release\bin' -snapshot
+
+ scriptcs version manager - 0.3.3
+
+ Obtaining version 'devbuild-0.13.0' from 'C:\scriptcs\artifacts\Release\bin'.
+ Installing version 'devbuild-0.13.0'.
+ Version 'devbuild-0.13.0' is now available.
+ Consider using svm use <version> to set it as the active scriptcs version.
+
+ > dir %HOME%\.svm\versions
+ 
+ Directory of C:\Users\Paul\.svm\versions
+
+ 29/12/2014  08:57 PM    <DIR>          .
+ 29/12/2014  08:57 PM    <DIR>          ..
+ 13/12/2014  08:32 AM    <DIR>          0.11.0
+ 29/12/2014  08:24 PM    <DIR>          0.12.0
+ 29/12/2014  08:57 PM    <DIR>          devbuild-0.13.0
+```
+
+**Example**
+
+```Shell
+ > svm install 0.11.0 -from 'C:\Downloads\ScriptCs.0.10.1.nupkg'
 ```
