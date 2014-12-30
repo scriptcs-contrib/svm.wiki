@@ -62,7 +62,7 @@ The following command will install a scriptcs version from path `<path>` as vers
 
 **Example**
 
-This example installs a soft-linked version `devbuild-0.13.0` from the local folder `C:\scriptcs\artifacts\Release\bin`. The `JUNCTION` (softlink) is visible via the `dir` command.
+This example installs a soft-linked version `devbuild-0.13.0` from the local folder `C:\scriptcs\artifacts\Release\bin` on a Windows box. The `JUNCTION` (softlink) is visible via the `dir` command.
 
 ```Shell
  > svm install devbuild-0.13.0 -f 'C:\scriptcs\artifacts\Release\bin'
@@ -84,9 +84,31 @@ This example installs a soft-linked version `devbuild-0.13.0` from the local fol
  29/12/2014  08:46 PM    <JUNCTION>     devbuild-0.13.0 [C:\scriptcs\artifacts\Release\bin]
 ```
 
+This example installs a soft-linked version `devbuild-0.13.0` from the local folder `~/Dev/scriptcs/artifacts/Release/bin` on a *nix box. The `l` (softlink) attribute is visible via the `ls -la` command.
+
+```Shell
+ > svm install devbuild-0.13.0 -f ~/Dev/scriptcs/artifacts/Release/bin
+
+ scriptcs version manager - 0.3.3 
+
+ Obtaining version 'devbuild-0.13.0' from '/home/paul/Dev/scriptcs/artifacts/Release/bin'. 
+ Installing version 'devbuild-0.13.0'. 
+ Version 'devbuild-0.13.0' is now available. 
+ Consider using svm use <version> to set it as the active scriptcs version. 
+
+ > ls -la $HOME/.svm/versions
+ total 16
+ drwxrwxr-x 4 paul paul 4096 Dec 30 10:28 .
+ drwxrwxr-x 6 paul paul 4096 Dec 30 09:45 ..
+ drwxrwxr-x 2 paul paul 4096 Dec 30 10:27 0.11.0
+ drwxrwxr-x 2 paul paul 4096 Dec 30 10:27 0.12.0
+ lrwxrwxrwx 1 paul paul   45 Dec 30 10:28 devbuild-0.13.0 -> /home/paul/Dev/scriptcs/artifacts/Release/bin
+```
+
 **Example**
 
-This example installs a snapshot version of the `devbuild-0.13.0` from the local folder `C:\scriptcs\artifacts\Release\bin`. There is no `JUNCTION` (softlink) visible via the `dir` command. 
+This example installs a snapshot version of the `devbuild-0.13.0` from the local folder `C:\scriptcs\artifacts\Release\bin` on a Windows box. There is no `JUNCTION` (softlink) visible via the `dir` command. 
+
 ```Shell
  > svm install devbuild-0.13.0 -from 'C:\scriptcs\artifacts\Release\bin' -snapshot
 
@@ -105,6 +127,28 @@ This example installs a snapshot version of the `devbuild-0.13.0` from the local
  13/12/2014  08:32 AM    <DIR>          0.11.0
  29/12/2014  08:24 PM    <DIR>          0.12.0
  29/12/2014  08:57 PM    <DIR>          devbuild-0.13.0
+```
+
+This example installs a snapshot version of the `devbuild-0.13.0` from the local folder `~/Dev/scriptcs/artifacts/Release/bin` on a *nix box. There is no `ls` (softlink) attribute visible via the `ls -la` command. 
+
+```Shell
+ > svm install devbuild-0.13.0 -from ~/Dev/scriptcs/artifacts/Release/bin -snapshot
+
+ scriptcs version manager - 0.3.3 
+
+ Obtaining version 'devbuild-0.13.0' from '/home/paul/Dev/scriptcs/artifacts/Release/bin'. 
+ Installing version 'devbuild-0.13.0'. 
+ Version 'devbuild-0.13.0' is now available. 
+ Consider using svm use <version> to set it as the active scriptcs version. 
+
+ > ls -la $HOME/.svm/versions
+ total 20
+ drwxrwxr-x 5 paul paul 4096 Dec 30 10:36 .
+ drwxrwxr-x 6 paul paul 4096 Dec 30 09:45 ..
+ drwxrwxr-x 2 paul paul 4096 Dec 30 10:27 0.11.0
+ drwxrwxr-x 2 paul paul 4096 Dec 30 10:27 0.12.0
+ drwxrwxr-x 2 paul paul 4096 Dec 30 10:36 devbuild-0.13.0
+
 ```
 
 **Example**
