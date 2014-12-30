@@ -129,7 +129,7 @@ This example installs a snapshot version of the `devbuild-0.13.0` from the local
  29/12/2014  08:57 PM    <DIR>          devbuild-0.13.0
 ```
 
-This example installs a snapshot version of the `devbuild-0.13.0` from the local folder `~/Dev/scriptcs/artifacts/Release/bin` on a *nix box. There is no `ls` (softlink) attribute visible via the `ls -la` command. 
+This example installs a snapshot version of the `devbuild-0.13.0` from the local folder `~/Dev/scriptcs/artifacts/Release/bin` on a *nix box. There is no `l` (softlink) attribute visible via the `ls -la` command. 
 
 ```Shell
  > svm install devbuild-0.13.0 -from ~/Dev/scriptcs/artifacts/Release/bin -snapshot
