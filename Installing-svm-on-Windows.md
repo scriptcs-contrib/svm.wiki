@@ -18,4 +18,4 @@ svm help
 
 ## Previous Versions
 
-svm supports in-place upgrades. The existing versions and active versions will be left in-place.
+svm supports in-place upgrades via the installers. The existing versions and active versions will be left in-place.
