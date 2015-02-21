@@ -52,6 +52,29 @@ The versions available are from the hard-coded list in svm that only contains th
  Consider using svm use <version> to set it as the active scriptcs version.
 ```
 
+The following special version of the command will install the latest scriptcs version.
+
+```Shell
+ svm install latest
+```
+
+**Example**
+
+```Shell
+ > svm install latest
+
+ scriptcs version manager - 0.3.7
+
+ Finding latest available version to install.
+ Latest available version found is '0.13.2'.
+ Downloading version '0.13.2' from 'http://chocolatey.org/api/v2/package/ScriptCs/0.13.2'.
+ Installing version '0.13.2'.
+ Version '0.13.2' is now available.
+ Active scriptcs version set to '0.13.2'.
+```
+
+If there are no other versions installed, then the version being installed will automatically be made the active version. An example of this can be seen in the preceding example.
+
 ## Install version from path
 
 The following command will install a scriptcs version from path `<path>` as version `<version>`. The path may be a local folder or a local NuGet package. If the path is a local folder, then a soft link to the local folder is created. Use the `-snapshot` option to create a snapshot of the local folder instead of a soft link.
