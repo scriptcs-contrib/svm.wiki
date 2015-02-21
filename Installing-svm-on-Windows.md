@@ -18,6 +18,4 @@ svm help
 
 ## Previous Versions
 
-Currently, svm does not support in-place upgrades. You will have to delete the previous version at `%HOME%\.svm` before running the installer again.
-
-In-place upgrades are on the roadmap.
+svm supports in-place upgrades. The existing versions and active versions will be left in-place.
