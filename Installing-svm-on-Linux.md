@@ -1,17 +1,18 @@
 ## Prerequisites
 
-Mono is required. It can be built from a tarball on Ubuntu 14.04 as follows:
+Mono is required. Download and install the latest version for your distro from:
+
+```
+http://www.mono-project.com/download/#download-lin
+```
+
+It can be installed on Ubuntu 14.04 as follows:
 
 ```Shell
-mkdir /tmp/scriptcs
-cd /tmp/scriptcs
-wget http://origin-download.mono-project.com/sources/mono/mono-3.10.0.tar.bz2 
-tar -xjvf mono-3.10.0.tar.bz2
-cd mono-3.10.0
-sudo apt-get -y install git autoconf libtool automake build-essential mono-devel gettext
-./configure --prefix=/usr/local
-make
-sudo make install
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
+echo "deb http://download.mono-project.com/repo/debian wheezy main" | sudo tee /etc/apt/sources.list.d/mono-xamarin.list
+sudo apt-get update
+sudo apt-get install mono-complete
 ```
 
 The following packages are required: `unzip`, `curl`. Install them on Ubuntu 14.04 as follows:
