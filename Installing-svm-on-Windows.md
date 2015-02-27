@@ -1,3 +1,7 @@
+## Prerequisites
+
+`.NET 4.5` is a requirement for `scriptcs` and `PowerShell 4` is a minimum requirement for the PowerShell based `svm` installers. 
+
 ## Install
 
 Run the following command in a _**Command Prompt**_. This does _**NOT**_ require the user to be an `Administrator`.
