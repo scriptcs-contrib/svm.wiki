@@ -1,6 +1,6 @@
 ## Prerequisites
 
-`.NET 4.5` is a requirement for `scriptcs` and `PowerShell 4` is a minimum requirement for the PowerShell based `svm` installers. 
+`.NET 4.5` is the minimum requirement for `scriptcs` and `PowerShell 4` is a minimum requirement for the PowerShell based `svm` installers. 
 
 ## Install
 
