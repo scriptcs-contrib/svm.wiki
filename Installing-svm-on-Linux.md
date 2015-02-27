@@ -1,6 +1,6 @@
 ## Prerequisites
 
-Mono is required. Download and install the latest version for your distro from:
+`.NET 4.5` is the minimum requirement for `scriptcs` which can be realised via `mono`. Download and install the latest version for your distro from:
 
 ```
 http://www.mono-project.com/download/#download-lin
