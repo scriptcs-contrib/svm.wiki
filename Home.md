@@ -13,13 +13,13 @@ svm is a cross platform version manager for [scriptcs](http://scriptcs.net/ "scr
 **Install specific scriptcs version**
 
 ```
-> svm install 0.13.2
+> svm install 0.13.3
 ```
 
 **Set active scriptcs version**
 
 ```
-> svm use 0.13.2
+> svm use 0.13.3
 ```
 
 **List installed scriptcs versions**
@@ -27,12 +27,11 @@ svm is a cross platform version manager for [scriptcs](http://scriptcs.net/ "scr
 ```
 > svm list
 
- scriptcs version manager - 0.3.7
+ scriptcs version manager - 0.3.8
 
  The following scriptcs versions are installed:
 
-      0.12.0
-      0.13.0
-   *  0.13.2
-      my-dev-build
+      my-dev-build    [ C:\Dev\scriptcs\Release\bin ]
+   *  0.13.3
+      0.13.2
 ```
