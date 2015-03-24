@@ -18,7 +18,7 @@ sudo apt-get install mono-complete
 The following packages are required: `unzip`, `curl`. Install them on Ubuntu 14.04 as follows:
 
 ```Shell
-sudo apt-get -y install unzip curl
+sudo apt-get -y install unzip curl libxml2-utils
 ```
 
 ## Install
