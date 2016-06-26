@@ -6,7 +6,7 @@
 http://www.mono-project.com/download/#download-lin
 ```
 
-It can be installed on Ubuntu 14.04 as follows:
+It can be installed on Ubuntu 16.04 as follows:
 
 ```Shell
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
@@ -15,10 +15,10 @@ sudo apt-get update
 sudo apt-get install mono-complete
 ```
 
-The following packages are required: `unzip`, `curl`, `libxml2-utils`. Install them on Ubuntu 14.04 as follows:
+The following packages are required: `unzip`, `curl`, `libxml2-utils`, `uuid-runtime`. Install them on Ubuntu 16.04 as follows:
 
 ```Shell
-sudo apt-get -y install unzip curl libxml2-utils
+sudo apt-get -y install unzip curl libxml2-utils uuid-runtime
 ```
 
 ## Install
