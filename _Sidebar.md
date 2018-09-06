@@ -2,9 +2,9 @@
 
 - [[Home]]
 - [[Installing svm]]
- - [Windows](Installing svm on Windows)
- - [OSX](Installing svm on OSX)
- - [Linux](Installing svm on Linux)
+ - [Windows](Installing-svm-on-Windows)
+ - [OSX](Installing-svm-on-OSX)
+ - [Linux](Installing-svm-on-Linux)
 - [[Updating svm]]
 - [Managing scriptcs versions](scriptcs versions)
  - [Install](Installing scriptcs versions)
